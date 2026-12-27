@@ -1,107 +1,274 @@
-<?xml version="1.0" encoding="utf-8"?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="BA" for="node" attr.name="base_addr" attr.type="string"/>
-  <key id="BP" for="node" attr.name="base_param" attr.type="string"/>
-  <key id="EH" for="edge" attr.name="edge_hid" attr.type="int"/>
-  <key id="HA" for="node" attr.name="high_addr" attr.type="string"/>
-  <key id="HP" for="node" attr.name="high_param" attr.type="string"/>
-  <key id="LT" for="node" attr.name="lock_type" attr.type="string"/>
-  <key id="MA" for="node" attr.name="master_addrspace" attr.type="string"/>
-  <key id="MX" for="node" attr.name="master_instance" attr.type="string"/>
-  <key id="MI" for="node" attr.name="master_interface" attr.type="string"/>
-  <key id="MS" for="node" attr.name="master_segment" attr.type="string"/>
-  <key id="MV" for="node" attr.name="master_vlnv" attr.type="string"/>
-  <key id="TM" for="node" attr.name="memory_type" attr.type="string"/>
-  <key id="SX" for="node" attr.name="slave_instance" attr.type="string"/>
-  <key id="SI" for="node" attr.name="slave_interface" attr.type="string"/>
-  <key id="MM" for="node" attr.name="slave_memmap" attr.type="string"/>
-  <key id="SS" for="node" attr.name="slave_segment" attr.type="string"/>
-  <key id="SV" for="node" attr.name="slave_vlnv" attr.type="string"/>
-  <key id="TU" for="node" attr.name="usage_type" attr.type="string"/>
-  <key id="VH" for="node" attr.name="vert_hid" attr.type="int"/>
-  <key id="VM" for="node" attr.name="vert_name" attr.type="string"/>
-  <key id="VT" for="node" attr.name="vert_type" attr.type="string"/>
-  <graph id="G" edgedefault="undirected" parse.nodeids="canonical" parse.edgeids="canonical" parse.order="nodesfirst">
-    <node id="n0">
-      <data key="BA">0x00000000</data>
-      <data key="BP">C0_DDR4_MEMORY_MAP_BASEADDR</data>
-      <data key="HA">0xFFFFFFFF</data>
-      <data key="HP">C0_DDR4_MEMORY_MAP_HIGHADDR</data>
-      <data key="MA">M00_AXI</data>
-      <data key="MX">/DataPath_xN_0</data>
-      <data key="MI">M00_AXI</data>
-      <data key="MS">SEG_ddr4_0_C0_DDR4_ADDRESS_BLOCK</data>
-      <data key="MV">xilinx.com:module_ref:DataPath_xN:1.0</data>
-      <data key="TM">both</data>
-      <data key="SX">/ddr4_0</data>
-      <data key="SI">C0_DDR4_S_AXI</data>
-      <data key="MM">C0_DDR4_MEMORY_MAP</data>
-      <data key="SS">C0_DDR4_ADDRESS_BLOCK</data>
-      <data key="SV">xilinx.com:ip:ddr4:2.2</data>
-      <data key="TU">memory</data>
-      <data key="VT">AC</data>
-    </node>
-    <node id="n1">
-      <data key="VM">zcu104bd</data>
-      <data key="VT">BC</data>
-    </node>
-    <node id="n2">
-      <data key="BA">0x0500000000</data>
-      <data key="BP">C_BASEADDR</data>
-      <data key="HA">0x05FFFFFFFF</data>
-      <data key="HP">C_HIGHADDR</data>
-      <data key="MA">Data</data>
-      <data key="MX">/zynq_ultra_ps_e_0</data>
-      <data key="MI">M_AXI_HPM1_FPD</data>
-      <data key="MS">SEG_DataPath_xN_0_reg0</data>
-      <data key="MV">xilinx.com:ip:zynq_ultra_ps_e:3.4</data>
-      <data key="TM">both</data>
-      <data key="SX">/DataPath_xN_0</data>
-      <data key="SI">S00_AXIL</data>
-      <data key="SS">reg0</data>
-      <data key="SV">xilinx.com:module_ref:DataPath_xN:1.0</data>
-      <data key="TU">register</data>
-      <data key="VT">AC</data>
-    </node>
-    <node id="n3">
-      <data key="BA">0x0400000000</data>
-      <data key="BP">C0_DDR4_MEMORY_MAP_BASEADDR</data>
-      <data key="HA">0x04FFFFFFFF</data>
-      <data key="HP">C0_DDR4_MEMORY_MAP_HIGHADDR</data>
-      <data key="MA">Data</data>
-      <data key="MX">/zynq_ultra_ps_e_0</data>
-      <data key="MI">M_AXI_HPM0_FPD</data>
-      <data key="MS">SEG_ddr4_0_C0_DDR4_ADDRESS_BLOCK</data>
-      <data key="MV">xilinx.com:ip:zynq_ultra_ps_e:3.4</data>
-      <data key="TM">both</data>
-      <data key="SX">/ddr4_0</data>
-      <data key="SI">C0_DDR4_S_AXI</data>
-      <data key="MM">C0_DDR4_MEMORY_MAP</data>
-      <data key="SS">C0_DDR4_ADDRESS_BLOCK</data>
-      <data key="SV">xilinx.com:ip:ddr4:2.2</data>
-      <data key="TU">memory</data>
-      <data key="VT">AC</data>
-    </node>
-    <node id="n4">
-      <data key="VH">2</data>
-      <data key="VM">zcu104bd</data>
-      <data key="VT">VR</data>
-    </node>
-    <node id="n5">
-      <data key="TU">active</data>
-      <data key="VH">2</data>
-      <data key="VT">PM</data>
-    </node>
-    <edge id="e0" source="n1" target="n4"/>
-    <edge id="e1" source="n4" target="n5"/>
-    <edge id="e2" source="n2" target="n5">
-      <data key="EH">2</data>
-    </edge>
-    <edge id="e3" source="n3" target="n5">
-      <data key="EH">2</data>
-    </edge>
-    <edge id="e4" source="n0" target="n5">
-      <data key="EH">2</data>
-    </edge>
-  </graph>
-</graphml>
+{
+    "graphjs": {
+        "version": "1.0",
+        "keys": [
+            {
+                "abrv": "VH",
+                "name": "vert_hid",
+                "type": "int",
+                "for": "node"
+            },
+            {
+                "abrv": "VM",
+                "name": "vert_name",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "VT",
+                "name": "vert_type",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "BA",
+                "name": "base_addr",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "HA",
+                "name": "high_addr",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "BP",
+                "name": "base_param",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "HP",
+                "name": "high_param",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "MA",
+                "name": "master_addrspace",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "MX",
+                "name": "master_instance",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "MI",
+                "name": "master_interface",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "MS",
+                "name": "master_segment",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "MV",
+                "name": "master_vlnv",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "SX",
+                "name": "slave_instance",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "SI",
+                "name": "slave_interface",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "MM",
+                "name": "slave_memmap",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "SS",
+                "name": "slave_segment",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "SV",
+                "name": "slave_vlnv",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "TM",
+                "name": "memory_type",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "TU",
+                "name": "usage_type",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "LT",
+                "name": "lock_type",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "BT",
+                "name": "boot_type",
+                "type": "string",
+                "for": "node"
+            },
+            {
+                "abrv": "EH",
+                "name": "edge_hid",
+                "type": "int",
+                "for": "edge"
+            }
+        ],
+        "vertice_type_order": [
+            {
+                "abrv": "BC",
+                "desc": "Block Container"
+            },
+            {
+                "abrv": "PR",
+                "desc": "Parital Reference"
+            },
+            {
+                "abrv": "VR",
+                "desc": "Variant"
+            },
+            {
+                "abrv": "PM",
+                "desc": "Variant Permutations"
+            },
+            {
+                "abrv": "CX",
+                "desc": "Boundary Connection"
+            },
+            {
+                "abrv": "AC",
+                "desc": "Assignment Coordinate"
+            },
+            {
+                "abrv": "ACE",
+                "desc": "Excluded Assign Coordinate"
+            },
+            {
+                "abrv": "APX",
+                "desc": "Boundary Aperture"
+            },
+            {
+                "abrv": "CIP",
+                "desc": "High level Processing System"
+            }
+        ],
+        "vertices": {
+            "V0": {
+                "VM": "zcu104bd",
+                "VT": "BC"
+            },
+            "V1": {
+                "VH": "2",
+                "VM": "zcu104bd",
+                "VT": "VR"
+            },
+            "V2": {
+                "VH": "2",
+                "VT": "PM",
+                "TU": "active"
+            },
+            "V3": {
+                "VT": "AC",
+                "BA": "0x00000000",
+                "HA": "0xFFFFFFFF",
+                "BP": "C0_DDR4_MEMORY_MAP_BASEADDR",
+                "HP": "C0_DDR4_MEMORY_MAP_HIGHADDR",
+                "MA": "M00_AXI",
+                "MX": "/DataPath_xN_0",
+                "MI": "M00_AXI",
+                "MS": "SEG_ddr4_0_C0_DDR4_ADDRESS_BLOCK",
+                "MV": "xilinx.com:module_ref:DataPath_xN:1.0",
+                "SX": "/ddr4_0",
+                "SI": "C0_DDR4_S_AXI",
+                "MM": "C0_DDR4_MEMORY_MAP",
+                "SS": "C0_DDR4_ADDRESS_BLOCK",
+                "SV": "xilinx.com:ip:ddr4:2.2",
+                "TM": "both",
+                "TU": "memory"
+            },
+            "V4": {
+                "VT": "AC",
+                "BA": "0x0400000000",
+                "HA": "0x04FFFFFFFF",
+                "BP": "C0_DDR4_MEMORY_MAP_BASEADDR",
+                "HP": "C0_DDR4_MEMORY_MAP_HIGHADDR",
+                "MA": "Data",
+                "MX": "/zynq_ultra_ps_e_0",
+                "MI": "M_AXI_HPM0_FPD",
+                "MS": "SEG_ddr4_0_C0_DDR4_ADDRESS_BLOCK",
+                "MV": "xilinx.com:ip:zynq_ultra_ps_e:3.5",
+                "SX": "/ddr4_0",
+                "SI": "C0_DDR4_S_AXI",
+                "MM": "C0_DDR4_MEMORY_MAP",
+                "SS": "C0_DDR4_ADDRESS_BLOCK",
+                "SV": "xilinx.com:ip:ddr4:2.2",
+                "TM": "both",
+                "TU": "memory"
+            },
+            "V5": {
+                "VT": "AC",
+                "BA": "0x0500000000",
+                "HA": "0x05FFFFFFFF",
+                "BP": "C_BASEADDR",
+                "HP": "C_HIGHADDR",
+                "MA": "Data",
+                "MX": "/zynq_ultra_ps_e_0",
+                "MI": "M_AXI_HPM1_FPD",
+                "MS": "SEG_DataPath_xN_0_reg0",
+                "MV": "xilinx.com:ip:zynq_ultra_ps_e:3.5",
+                "SX": "/DataPath_xN_0",
+                "SI": "S00_AXIL",
+                "SS": "reg0",
+                "SV": "xilinx.com:module_ref:DataPath_xN:1.0",
+                "TM": "both",
+                "TU": "register"
+            }
+        },
+        "edges": [
+            {
+                "src": "V0",
+                "trg": "V1"
+            },
+            {
+                "src": "V1",
+                "trg": "V2"
+            },
+            {
+                "src": "V3",
+                "trg": "V2",
+                "EH": "2"
+            },
+            {
+                "src": "V4",
+                "trg": "V2",
+                "EH": "2"
+            },
+            {
+                "src": "V5",
+                "trg": "V2",
+                "EH": "2"
+            }
+        ]
+    }
+}

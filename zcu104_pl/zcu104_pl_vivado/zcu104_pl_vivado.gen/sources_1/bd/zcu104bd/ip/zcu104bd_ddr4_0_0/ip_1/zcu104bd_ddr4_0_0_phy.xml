@@ -2464,57 +2464,57 @@
         <spirit:displayName>Bank Type</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.BANK_TYPE">HP_IO</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>ADDR_WIDTH</spirit:name>
         <spirit:displayName>ADDR WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.ADDR_WIDTH">17</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>BANK_WIDTH</spirit:name>
         <spirit:displayName>BANK WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.BANK_WIDTH">2</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>BANK_GROUP_WIDTH</spirit:name>
         <spirit:displayName>BANK GROUP WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.BANK_GROUP_WIDTH">2</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>LR_WIDTH</spirit:name>
         <spirit:displayName>LR WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.LR_WIDTH">1</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>CKE_WIDTH</spirit:name>
         <spirit:displayName>CKE WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.CKE_WIDTH">1</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>COLUMN_WIDTH</spirit:name>
         <spirit:displayName>COLUMN WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.COLUMN_WIDTH">10</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>CS_WIDTH</spirit:name>
         <spirit:displayName>CS WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.CS_WIDTH">1</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>ODT_WIDTH</spirit:name>
         <spirit:displayName>ODT WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.ODT_WIDTH">1</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>DQ_WIDTH</spirit:name>
         <spirit:displayName>DQ WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.DQ_WIDTH">64</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>DQS_WIDTH</spirit:name>
         <spirit:displayName>DQS WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.DQS_WIDTH">8</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>DM_WIDTH</spirit:name>
         <spirit:displayName>DM WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.DM_WIDTH">8</spirit:value>
@@ -2529,7 +2529,7 @@
         <spirit:displayName>Mode register_0 value</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.MR2">0</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>tCK</spirit:name>
         <spirit:displayName>tCK</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.tCK">938</spirit:value>
@@ -2539,7 +2539,7 @@
         <spirit:displayName>tXPR</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.tXPR">72</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>nCK_PER_CLK</spirit:name>
         <spirit:displayName>nCK PER CLK</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.nCK_PER_CLK">4</spirit:value>
@@ -2554,17 +2554,17 @@
         <spirit:displayName>tZQINIT</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.tZQINIT">256</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>MEM_COMP_WIDTH</spirit:name>
         <spirit:displayName>MEM COMP WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.MEM_COMP_WIDTH">8</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>MEM_DEVICE_WIDTH</spirit:name>
         <spirit:displayName>MEMORY DEVICE WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.MEM_DEVICE_WIDTH">64</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>PLL_WIDTH</spirit:name>
         <spirit:displayName>PLL WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.PLL_WIDTH">3</spirit:value>
@@ -2577,12 +2577,12 @@
                                                 39&apos;b000_011_011_011_011_111_111_011_011_011_011_000_011,                                                                                  39&apos;b000_000_000_000_000_000_000_000_000_001_001_001_001,                                                                                  39&apos;b001_001_001_000_000_001_001_001_001_001_001_001_001,                                                                                  39&apos;b000_001_001_001_001_101_101_001_00
 1_001_001_001_001  </spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>BYTES</spirit:name>
         <spirit:displayName>BYTES</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.BYTES">11</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>DBYTES</spirit:name>
         <spirit:displayName>DBYTES</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.DBYTES">8</spirit:value>
@@ -2592,7 +2592,7 @@
         <spirit:displayName>PING_PONG_CH1_BYTES_MAP</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.PING_PONG_CH1_BYTES_MAP">11&apos;b00000000000</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>PING_PONG_PHY</spirit:name>
         <spirit:displayName>PING PONG PHY</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.PING_PONG_PHY">1</spirit:value>
@@ -2640,7 +2640,7 @@
         <spirit:displayName>PHY BYTE ALLOC PARAM</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.PHY_BYTE_ALLOC_PARAM">{{8{2&apos;b11}}, {3{2&apos;b00}}} </spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>DATA_BUF_ADDR_WIDTH</spirit:name>
         <spirit:displayName>DATA BUF ADDR WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.DATA_BUF_ADDR_WIDTH">5</spirit:value>
@@ -2755,17 +2755,17 @@
         <spirit:displayName>tRTP</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.tRTP">8</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>RANK_WIDTH</spirit:name>
         <spirit:displayName>RANK WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.RANK_WIDTH">1</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>CK_WIDTH</spirit:name>
         <spirit:displayName>CK WIDTH</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.CK_WIDTH">1</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>DATABITS_PER_STROBE</spirit:name>
         <spirit:displayName>DATABITS PER STROBE</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.DATABITS_PER_STROBE">8</spirit:value>
@@ -2785,19 +2785,13 @@
         <spirit:displayName>IS CUSTOM</spirit:displayName>
         <spirit:value spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.IS_CUSTOM">false</spirit:value>
       </spirit:modelParameter>
-      <spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
         <spirit:name>Slot</spirit:name>
         <spirit:displayName>Slot</spirit:displayName>
         <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.Slot">1</spirit:value>
       </spirit:modelParameter>
     </spirit:modelParameters>
   </spirit:model>
-  <spirit:cpus>
-    <spirit:cpu>
-      <spirit:name>zcu104bd_ddr4_0_0_phy</spirit:name>
-      <spirit:addressSpaceRef spirit:addressSpaceRef="dummy"/>
-    </spirit:cpu>
-  </spirit:cpus>
   <spirit:description>PHY for DDR4 interfaces for Ultrascale Architecture</spirit:description>
   <spirit:parameters>
     <spirit:parameter>
@@ -4834,7 +4828,7 @@
   <spirit:vendorExtensions>
     <xilinx:coreExtensions>
       <xilinx:displayName>DDR4 SDRAM PHY IP</xilinx:displayName>
-      <xilinx:coreRevision>0</xilinx:coreRevision>
+      <xilinx:coreRevision>5</xilinx:coreRevision>
       <xilinx:configElementInfos>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.C0.ControllerType" xilinx:valueSource="propagated"/>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.C0.DDR4_CLKFBOUT_MULT" xilinx:valueSource="propagated"/>
@@ -4880,10 +4874,10 @@
       </xilinx:configElementInfos>
     </xilinx:coreExtensions>
     <xilinx:packagingInfo>
-      <xilinx:xilinxVersion>2022.2</xilinx:xilinxVersion>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="ee33f477"/>
+      <xilinx:xilinxVersion>2024.2</xilinx:xilinxVersion>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="8b25d9be"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="75959f5e"/>
-      <xilinx:checksum xilinx:scope="hdlParameters" xilinx:value="5f78b9ec"/>
+      <xilinx:checksum xilinx:scope="hdlParameters" xilinx:value="ced8af64"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="c74d2af3"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>

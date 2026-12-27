@@ -1,0 +1,800 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:37 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_zynq_ultra_ps_e_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_zynq_ultra_ps_e_0_0 from xilinx.com:ip:zynq_ultra_ps_e:3.4 (Rev. 1) to xilinx.com:ip:zynq_ultra_ps_e:3.5 (Rev. 5)
+
+2. Upgrade messages
+-------------------
+
+Set parameter PSU__GPIO_EMIO__PERIPHERAL__IO to value 95 (source 'default')
+WARNING: upgrade cannot add parameter PSU__USE__USB3_0_HUB with default value 0 : a parameter called PSU__USE__USB3_0_HUB already exists in zynq_ultra_ps_e_v3_5
+WARNING: upgrade cannot add parameter PSU__USE__USB3_1_HUB with default value 0 : a parameter called PSU__USE__USB3_1_HUB already exists in zynq_ultra_ps_e_v3_5
+Set parameter PSU__PROTECTION__FPD_SEGMENTS to value SA:0xFD1A0000; SIZE:1280; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD000000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD010000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD020000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD030000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD040000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD050000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD610000; SIZE:512; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware |  SA:0xFD5D0000; SIZE:64; UNIT:KB; RegionTZ:Secure; WrAllowed:Read/Write; subsystemId:PMU Firmware | SA:0xFD1A0000 ; SIZE:1280; UNIT:KB; RegionTZ:Secure ; WrAllowed:Read/Write; subsystemId:Secure Subsystem (source 'default')
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:37 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_util_vector_logic_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_util_vector_logic_0_0 (xilinx.com:ip:util_vector_logic:2.0) from (Rev. 2) to (Rev. 4)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:37 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_rst_ddr4_0_266M_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_rst_ddr4_0_266M_0 (xilinx.com:ip:proc_sys_reset:5.0) from (Rev. 13) to (Rev. 16)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:36 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_ps8_0_axi_periph_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_ps8_0_axi_periph_0 (xilinx.com:ip:axi_interconnect:2.1) from (Rev. 28) to (Rev. 34)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:36 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_proc_sys_reset_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_proc_sys_reset_0_0 (xilinx.com:ip:proc_sys_reset:5.0) from (Rev. 13) to (Rev. 16)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:36 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_ddr4_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_ddr4_0_0 (xilinx.com:ip:ddr4:2.2) from (Rev. 17) to (Rev. 24)
+
+2. Warnings
+-----------
+
+WARNING: INFO: upgrade from same called
+
+
+3. Upgrade messages
+-------------------
+
+Set parameter C0.DDR4_EN_PARITY to value false (source 'default')
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:39:35 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'zcu104bd_axi_smc_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of zcu104bd_axi_smc_0 (xilinx.com:ip:smartconnect:1.0) from (Rev. 19) to (Rev. 25)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection and Interface Information
+---------------------------------------
+
+Connection and Interface information can not be compared for deferred elaboration IPs.
+zcu104bd_axi_smc_0 may have connection or interface changes.
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:42 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32toint32d6'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32toint32d6 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:41 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32toFp16'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32toFp16 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:40 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32sub11'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32sub11 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:39 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32rsqrt32'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32rsqrt32 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:38 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32mul8s'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32mul8s (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:38 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32mul8'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32mul8 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:37 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32lt0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32lt0 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:36 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32int16d6'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32int16d6 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:35 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32int16d4'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32int16d4 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:34 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32exp20'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32exp20 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:33 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32div28'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32div28 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:32 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32add11'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32add11 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:32 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp32acc22'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp32acc22 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:31 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16toint9d4'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16toint9d4 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:30 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16toFp32s'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16toFp32s (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:29 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16toFp32'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16toFp32 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:28 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16sub8'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16sub8 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:27 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16rsqrt4'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16rsqrt4 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:26 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16mul7s'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16mul7s (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:25 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16mul6'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16mul6 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:24 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16lt0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16lt0 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:24 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16int9d4'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16int9d4 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:23 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16int5d4'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16int5d4 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:22 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16ex12'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16ex12 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:21 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16div12'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16div12 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:20 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16add8'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16add8 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:19 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16add6'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16add6 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:18 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fp16acc16'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fp16acc16 (xilinx.com:ip:floating_point:7.1) from (Rev. 15) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:17 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'AxiDatamover512'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of AxiDatamover512 (xilinx.com:ip:axi_datamover:5.1) from (Rev. 29) to (Rev. 35)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 27 09:38:16 2026
+| Host         : whp-virtual-machine running 64-bit Ubuntu 22.04.5 LTS
+| Command      : upgrade_ip
+| Device       : xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'AxiDatamover128'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of AxiDatamover128 (xilinx.com:ip:axi_datamover:5.1) from (Rev. 29) to (Rev. 35)
+
